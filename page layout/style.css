@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@400;600;700&display=swap');
 
 * {
@@ -169,17 +168,6 @@ h3 {
     margin-bottom: 15px;
     font-family: 'Montserrat', sans-serif;
     font-size: 19px;
-}
-
-cite {
-    color: #243b55;
-    display: block;
-    font-weight: 600;
-    margin-top: 10px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
-    font-style: normal;
-
 }
 
 
