@@ -1,0 +1,240 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f2f2;
+    color: #333;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 20px;
+}
+
+.wrapper {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    margin: 0 auto;
+    max-width: 100%;
+    padding: 20px;
+    width: 820px;
+}
+
+
+#header {
+    background-color: #243b55;
+    background-image: linear-gradient(
+        rgba(15, 32, 60, 0.65),
+        rgba(15, 32, 60, 0.65)
+    ), url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+    background-size: cover;
+    background-position: center;
+    background-origin: border-box;
+    background-clip: border-box;
+    border-radius: 8px;
+    color: white;
+    height: 240px;
+    margin-bottom: 20px;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#header h1 {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px #000;
+    text-transform: uppercase;
+}
+
+#header p {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+nav {
+    background-color: #243b55;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #f0c674;
+    text-decoration: underline;
+}
+
+
+main {
+    line-height: 1.8;
+    padding: 10px;
+}
+
+main p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+
+figure {
+    background-color: #f4f4f4;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    float: left;
+    margin: 0 20px 15px 0;
+    padding: 10px;
+    width: 200px;
+}
+
+figure img {
+    border-radius: 5px;
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+figcaption {
+    color: #555;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    font-weight: 400;
+    padding-top: 8px;
+    text-align: center;
+}
+
+
+main::after {
+    clear: both;
+    content: "";
+    display: block;
+}
+
+
+h2 {
+    border-bottom: 2px solid #243b55;
+    color: #243b55;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    margin: 30px 0 15px;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #526b8a;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+
+blockquote {
+    background-color: #f1f4f8;
+    border-left: 5px solid #243b55;
+    border-radius: 5px;
+    color: #444;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+    margin: 25px 10px;
+    padding: 20px;
+}
+
+cite {
+    color: #243b55;
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+
+footer {
+    background-color: #243b55;
+    border-radius: 6px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #f0c674;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .wrapper {
+        padding: 12px;
+        width: 100%;
+    }
+
+    #header {
+        height: auto;
+        padding: 45px 10px;
+    }
+
+    #header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    figure {
+        float: none;
+        margin: 0 auto 20px;
+        width: 200px;
+    }
+
+    main p {
+        text-align: left;
+    }
+}
