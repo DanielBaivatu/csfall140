@@ -6,22 +6,23 @@
 }
 
 body {
-    background-color: #f2f2f2;
-    color: #333;
-    font-family: 'Lora', Georgia, serif;
     font-size: 16px;
     margin: 0;
+    background-color: #f2f2f2;
     padding: 20px;
+    color: #333;
+    font-family: 'Lora', Georgia, serif;
+
 }
 
 .wrapper {
     background-color: white;
+    padding: 20px;
     border-radius: 10px;
+    max-width: 100%;
+    width: 820px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
     margin: 0 auto;
-    max-width: 100%;
-    padding: 20px;
-    width: 820px;
 }
 
 
@@ -30,53 +31,56 @@ body {
     background-image: linear-gradient(
         rgba(15, 32, 60, 0.65),
         rgba(15, 32, 60, 0.65)
-    ), url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+    ), url("salt_lake_temple.jpg");
     background-size: cover;
-    background-position: center;
-    background-origin: border-box;
-    background-clip: border-box;
-    border-radius: 8px;
-    color: white;
     height: 240px;
     margin-bottom: 20px;
+     background-clip: border-box;
     padding: 70px 20px;
     text-align: center;
+    background-position: center;
+    border-radius: 8px;
+    color: white;
+    background-origin: border-box;
+
 }
 
 #header h1 {
-    color: white;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 32px;
-    font-weight: 700;
-    text-shadow: 2px 2px 5px #000;
     text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    text-shadow: 2px 2px 5px #000;
+    font-size: 32px;
+
 }
 
 #header p {
     color: white;
-    font-family: 'Montserrat', sans-serif;
     font-size: 16px;
     font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+
 }
 
 
 nav {
     background-color: #243b55;
-    border-radius: 6px;
     margin-bottom: 25px;
-    padding: 15px;
+    border-radius: 6px;
     text-align: center;
+    padding: 15px;
 }
 
 nav a {
     color: white;
+    text-transform: uppercase;
     font-family: 'Montserrat', sans-serif;
-    font-size: 14px;
-    font-weight: 600;
     margin: 0 20px;
     text-decoration: none;
-    text-transform: uppercase;
+    font-size: 14px;
     transition: color 0.3s ease;
+    font-weight: 600;
 }
 
 nav a:hover {
@@ -92,21 +96,22 @@ main {
 
 main p {
     font-size: 16px;
-    font-weight: 400;
-    line-height: 1.8;
     margin-bottom: 20px;
+    font-weight: 400;
     text-align: justify;
+    line-height: 1.8;
+
 }
 
 
 figure {
     background-color: #f4f4f4;
-    border: 2px solid #ddd;
-    border-radius: 8px;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
     float: left;
-    margin: 0 20px 15px 0;
+    border-radius: 8px;
     padding: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    margin: 0 20px 15px 0;
+    border: 2px solid #ddd;
     width: 200px;
 }
 
@@ -122,9 +127,22 @@ figcaption {
     font-family: 'Montserrat', sans-serif;
     font-size: 13px;
     font-style: italic;
-    font-weight: 400;
     padding-top: 8px;
     text-align: center;
+    font-weight: 400;
+
+}
+
+
+footer {
+    background-color: #243b55;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 30px;
+    border-radius: 6px;
+    padding: 20px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
 }
 
 
@@ -147,46 +165,36 @@ h2 {
 
 h3 {
     color: #526b8a;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 19px;
     font-weight: 600;
     margin-bottom: 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+}
+
+cite {
+    color: #243b55;
+    display: block;
+    font-weight: 600;
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-style: normal;
+
 }
 
 
 blockquote {
     background-color: #f1f4f8;
     border-left: 5px solid #243b55;
-    border-radius: 5px;
-    color: #444;
-    font-size: 17px;
-    font-style: italic;
     line-height: 1.8;
     margin: 25px 10px;
+    border-radius: 5px;
     padding: 20px;
+    font-size: 17px;
+    font-style: italic;
+    color: #444;
 }
 
-cite {
-    color: #243b55;
-    display: block;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
-    font-style: normal;
-    font-weight: 600;
-    margin-top: 10px;
-}
-
-
-footer {
-    background-color: #243b55;
-    border-radius: 6px;
-    color: white;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
-    margin-top: 30px;
-    padding: 20px;
-    text-align: center;
-}
 
 footer p {
     margin-bottom: 10px;
@@ -194,8 +202,8 @@ footer p {
 
 footer a {
     color: #f0c674;
-    font-weight: 600;
     text-decoration: none;
+    font-weight: 600;
 }
 
 footer a:hover {

@@ -1,0 +1,246 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 16px;
+    margin: 0;
+    background-color: #f2f2f2;
+    padding: 20px;
+    color: #333;
+    font-family: 'Lora', Georgia, serif;
+
+}
+
+.wrapper {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 100%;
+    width: 820px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    margin: 0 auto;
+}
+
+nav a:active {
+    color: #ffcc00;
+    background-color: #526b8a;
+}
+
+#header {
+    background-color: #243b55;
+    background-image: linear-gradient(
+        rgba(15, 32, 60, 0.65),
+        rgba(15, 32, 60, 0.65)
+    ), url("salt_lake_temple.jpg");
+    background-size: cover;
+    height: 240px;
+    margin-bottom: 20px;
+     background-clip: border-box;
+    padding: 70px 20px;
+    text-align: center;
+    background-position: center;
+    border-radius: 8px;
+    color: white;
+    background-origin: border-box;
+
+}
+
+#header h1 {
+    text-transform: uppercase;
+    color: white;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    text-shadow: 2px 2px 5px #000;
+    font-size: 32px;
+
+}
+
+
+#header p {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+
+nav {
+    background-color: #243b55;
+    margin-bottom: 25px;
+    border-radius: 6px;
+    text-align: center;
+    padding: 15px;
+}
+
+main {
+    line-height: 1.8;
+    padding: 10px;
+}
+
+
+nav a:hover {
+    color: #f0c674;
+    text-decoration: underline;
+}
+
+
+
+main p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-weight: 400;
+    text-align: justify;
+    line-height: 1.8;
+
+}
+
+
+figure {
+    background-color: #f4f4f4;
+    float: left;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    margin: 0 20px 15px 0;
+    border: 2px solid #ddd;
+    width: 200px;
+}
+
+
+h2 {
+    border-bottom: 2px solid #243b55;
+    color: #243b55;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    margin: 30px 0 15px;
+    padding-bottom: 8px;
+}
+
+
+figure img {
+    border-radius: 5px;
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+figcaption {
+    color: #555;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    padding-top: 8px;
+    text-align: center;
+    font-weight: 400;
+
+}
+
+
+footer {
+    background-color: #243b55;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 30px;
+    border-radius: 6px;
+    padding: 20px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+main::after {
+    clear: both;
+    content: "";
+    display: block;
+}
+
+
+h3 {
+    color: #526b8a;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+}
+
+cite {
+    color: #243b55;
+    display: block;
+    font-weight: 600;
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-style: normal;
+
+}
+
+
+blockquote {
+    background-color: #f1f4f8;
+    border-left: 5px solid #243b55;
+    line-height: 1.8;
+    margin: 25px 10px;
+    border-radius: 5px;
+    padding: 20px;
+    font-size: 17px;
+    font-style: italic;
+    color: #444;
+}
+
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #f0c674;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .wrapper {
+        padding: 12px;
+        width: 100%;
+    }
+
+    #header {
+        height: auto;
+        padding: 45px 10px;
+    }
+
+    #header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    figure {
+        float: none;
+        margin: 0 auto 20px;
+        width: 200px;
+    }
+
+    main p {
+        text-align: left;
+    }
+}
