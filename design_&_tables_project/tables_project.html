@@ -1,42 +1,236 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apex Legends - Characters</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
+    <title>Apex Legends Characters</title>
+
+    <style>
+
+        /* General Page Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #888481;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        /* Header */
+        header {
+            padding: 10px 20px;
+            background-color: #888481;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            gap: 25px;
+            padding: 12px 20px;
+            background-color: #77716f;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Layout */
+        .container {
+            display: flex;
+            gap: 35px;
+            padding: 20px;
+            align-items: flex-start;
+        }
+
+        /* Main Content */
+        main {
+            flex: 4;
+            min-width: 0;
+        }
+
+        /* Right Sidebar */
+        aside {
+            flex: 1;
+            min-width: 230px;
+            padding: 10px;
+        }
+
+        h2 {
+            font-size: 26px;
+        }
+
+        h3 {
+            font-size: 21px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.4;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        caption {
+            font-size: 20px;
+            font-weight: bold;
+            padding: 15px;
+        }
+
+        th, td {
+            border: 1px solid #eeeeee;
+            padding: 12px;
+            text-align: left;
+        }
+
+        /* Table Header */
+        th {
+            background-color: #c5aaba;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Alternating Table Rows */
+        tbody tr:nth-child(even) {
+            background-color: #a29c99;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: #888481;
+        }
+
+        /* Table Footer */
+        tfoot td {
+            background-color: #a29c99;
+            font-weight: bold;
+        }
+
+        /* Tips */
+        ul {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Sidebar Links */
+        aside a {
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            padding: 15px;
+            text-align: center;
+            background-color: #77716f;
+            margin-top: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 700px) {
+
+            /* Stack Navigation Links */
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                display: block;
+            }
+
+            /* Move Sidebar Below Main Content */
+            .container {
+                flex-direction: column;
+            }
+
+            main, aside {
+                width: 100%;
+            }
+
+            /* Allow Table to Scroll */
+            main {
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 550px;
+            }
+        }
+
+    </style>
 </head>
 
 <body>
 
+    <!-- Header -->
+    <header>
+        <h1>Apex Legends Characters</h1>
+    </header>
+
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#characters">Characters</a>
+        <a href="#tips">Playing Tips</a>
+        <a href="#about">About</a>
+    </nav>
+
+
+    <!-- Main Container -->
     <div class="container">
 
         <!-- Main Content -->
-        <main class="main-content">
+        <main id="home">
 
-            <h1>About Apex Legends</h1>
+            <h2>About Apex Legends</h2>
 
             <p>
                 Apex Legends is a free-to-play battle royale game
                 where players choose different characters called
-                Legends. Each Legend has unique abilities and
-                special skills that help their team survive,
-                fight enemies, and win matches.
+                Legends. Each Legend has unique abilities, special
+                skills, and different roles that help their team
+                survive, fight enemies, and win matches.
             </p>
 
-            <h2>Apex Legends Characters and Abilities</h2>
 
+            <h2 id="characters">
+                Apex Legends Characters and Features
+            </h2>
+
+
+            <!-- Characters Table -->
             <table>
 
                 <caption>
-                    Apex Legends Characters, Ultimates and Classes
+                    Apex Legends Characters and Their Abilities
                 </caption>
 
                 <thead>
                     <tr>
                         <th>Character</th>
-                        <th>Ultimate</th>
+                        <th>Ultimate Ability</th>
                         <th>Class and Description</th>
                     </tr>
                 </thead>
@@ -51,18 +245,20 @@
                             <strong>Rolling Thunder</strong>
                             <br><br>
                             Calls in an artillery strike that
-                            slowly moves across the battlefield,
-                            damaging and disrupting enemies.
+                            slowly moves across the battlefield
+                            and damages or disrupts enemies.
                         </td>
 
                         <td>
                             <strong>Assault</strong>
                             <br><br>
-                            Designed for combat. Assault Legends
-                            carry extra ammunition and grenades
-                            and have advantages when fighting enemies.
+                            Focuses on combat and attacking enemies.
+                            Assault Legends have advantages when
+                            collecting ammunition and fighting
+                            opponents.
                         </td>
                     </tr>
+
 
                     <!-- Lifeline -->
                     <tr>
@@ -71,19 +267,20 @@
                         <td>
                             <strong>D.O.C. Halo</strong>
                             <br><br>
-                            Throws D.O.C. to activate a Halo Shield
-                            System that blocks bullets and helps
-                            players inside heal faster.
+                            Deploys D.O.C.'s Halo Shield System
+                            to block bullets and help players
+                            inside heal faster.
                         </td>
 
                         <td>
                             <strong>Support</strong>
                             <br><br>
-                            Focuses on helping teammates survive.
-                            Support Legends can heal and revive
-                            their squad more effectively.
+                            Focuses on helping teammates survive
+                            through healing, reviving, and
+                            supporting the squad.
                         </td>
                     </tr>
+
 
                     <!-- Bloodhound -->
                     <tr>
@@ -101,10 +298,11 @@
                             <strong>Recon</strong>
                             <br><br>
                             Specializes in tracking enemies,
-                            gathering information, and revealing
-                            enemy positions around the battlefield.
+                            gathering information, and locating
+                            opponents around the battlefield.
                         </td>
                     </tr>
+
 
                     <!-- Gibraltar -->
                     <tr>
@@ -114,17 +312,18 @@
                             <strong>Defensive Bombardment</strong>
                             <br><br>
                             Calls in a concentrated mortar strike
-                            on a marked position to attack enemies.
+                            on a marked location to attack enemies.
                         </td>
 
                         <td>
                             <strong>Support</strong>
                             <br><br>
-                            Helps protect and support teammates.
-                            Support Legends can heal and revive
-                            their squad more effectively.
+                            Focuses on protecting and helping
+                            teammates through defensive abilities
+                            and squad support.
                         </td>
                     </tr>
+
 
                     <!-- Pathfinder -->
                     <tr>
@@ -141,41 +340,55 @@
                         <td>
                             <strong>Skirmisher</strong>
                             <br><br>
-                            Focuses on fast movement and mobility.
-                            Skirmishers can quickly enter fights,
-                            escape danger, and reposition.
+                            Focuses on mobility and movement.
+                            Skirmishers can quickly reposition,
+                            escape danger, and enter fights.
                         </td>
                     </tr>
 
                 </tbody>
 
+
+                <!-- Merged Table Cell -->
+                <tfoot>
+                    <tr>
+                        <td colspan="3">
+                            Each Legend has unique abilities
+                            and a different role that contributes
+                            to the team's success.
+                        </td>
+                    </tr>
+                </tfoot>
+
             </table>
 
-            <h2>Tips for Playing Apex Legends</h2>
+
+            <!-- Playing Tips -->
+            <h2 id="tips">Tips for Playing Apex Legends</h2>
 
             <ul>
                 <li>Choose a Legend that matches your playstyle.</li>
-                <li>Use your ultimate ability at the right time.</li>
+                <li>Learn how to use each Legend's abilities.</li>
                 <li>Communicate and work together with your squad.</li>
-                <li>Learn each character's abilities.</li>
-                <li>Use teamwork to survive and win matches.</li>
+                <li>Use your ultimate ability at the right time.</li>
+                <li>Work as a team to survive and win matches.</li>
             </ul>
 
         </main>
 
 
-        <!-- Sidebar -->
-        <aside class="sidebar">
+        <!-- Right Sidebar -->
+        <aside id="about">
 
             <h2>About This Website</h2>
 
             <p>
-                I chose Apex Legends because I enjoy playing
-                the game and learning about its different
-                characters. Each Legend has unique abilities,
-                roles, and playstyles that make the game
-                interesting.
+                I chose Apex Legends because it is one of my
+                favorite games. I enjoy learning about the
+                different characters, their abilities, and
+                their different playstyles.
             </p>
+
 
             <h3>Game Information</h3>
 
@@ -187,23 +400,45 @@
 
             <p>Publisher: Electronic Arts</p>
 
-            <h3>Legend Classes</h3>
 
-            <p>Assault: Combat-focused.</p>
+            <h3>Character Classes</h3>
 
-            <p>Support: Helps and heals teammates.</p>
+            <p>
+                <strong>Assault:</strong> Focuses on combat.
+            </p>
 
-            <p>Recon: Tracks and finds enemies.</p>
+            <p>
+                <strong>Support:</strong> Helps and heals teammates.
+            </p>
 
-            <p>Skirmisher: Focuses on mobility.</p>
+            <p>
+                <strong>Recon:</strong> Tracks enemies and gathers information.
+            </p>
 
-            <p>Controller: Controls areas and strategy.</p>
+            <p>
+                <strong>Skirmisher:</strong> Focuses on mobility.
+            </p>
+
+            <p>
+                <strong>Controller:</strong> Controls areas and defenses.
+            </p>
+
+
+            <h3>About the Table</h3>
+
+            <p>
+                This table displays five Apex Legends characters.
+                The first column identifies each character,
+                the second explains their ultimate ability,
+                and the third describes their class and role.
+            </p>
+
 
             <h3>Source</h3>
 
             <p>
                 Character abilities and class information
-                from the official Apex Legends guide.
+                were gathered from the official EA website.
             </p>
 
             <p>
@@ -213,9 +448,22 @@
                 </a>
             </p>
 
+            <p>
+                <a href="https://www.ea.com/games/apex-legends/apex-legends/characters-hub"
+                   target="_blank">
+                    Apex Legends Characters
+                </a>
+            </p>
+
         </aside>
 
     </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>Apex Legends Characters | Web Design Project | 2026</p>
+    </footer>
 
 </body>
 </html>
