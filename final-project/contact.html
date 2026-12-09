@@ -3,9 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact">
     <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+
+<body style="background-image: url('images/background.jpg');">
+
+    <header id="header">
+
+        <h1>Discover The Beautiful Islands of Fiji</h1>
     
+    </header>
+
+    <nav>
+        <a href="homepage.html" class="active">Home</a>
+        <a href="facts_about_fiji.html">Facts About Fiji</a>
+        <a href="culture_&_traditions.html">Culture and Traditions</a>
+        <a href="food.html">Food</a>
+        <a href="tourism_&_attractions.html">Tourism Attractions</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <h2>Contact Us</h2>
+
+        <div class="content">
+
+            <figure>
+                <img src="images/hotel_1.jpg"
+                     alt="Beautiful sunset on a tropical beach">
+                <figcaption>AI-generated image of a tropical sunset.</figcaption>
+            </figure>
+
+            <div>
+
+                <h3>We Would Love to Hear From You!</h3>
+
+                <p>
+                    Thank you for visiting Discover The Beautiful Islands of Fiji.
+                    The purpose of the Discover The Beautiful Islands of Fiji 
+                    website is to offer information about Fiji, its people and
+                    customs, food, and other attractions.
+
+                </p>
+
+                <p>
+                    If you have suggestions for or feedback about this website,
+                    please provide us with your comments through the form below.
+
+
+                <p>
+                    For official travel information, visit
+                    <a href="https://www.fiji.travel/"
+                       target="_blank">
+                        Tourism Fiji.
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+        <h2>Visitor Feedback Form</h2>
+
+        <p>
+            This form is for demonstration purposes only.
+            It will not transmit or save messages.
+        </p>
+
+        <form action="#" method="post">
+
+            <label for="name">Full Name:</label>
+
+            <input type="text"
+                   id="name"
+                   name="name"
+                   placeholder="Enter your full name"
+                   required>
+
+            <label for="email">Email Address:</label>
+
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label for="country">Country:</label>
+
+            <input type="text"
+                   id="country"
+                   name="country"
+                   placeholder="Enter your country"
+                   required>
+
+            <label for="topic">Topic of Interest:</label>
+
+            <select id="topic" name="topic" required>
+
+                <option value="">Select a topic</option>
+
+                <option value="facts">
+                    Facts About Fiji
+                </option>
+
+                <option value="culture">
+                    Culture and Traditions
+                </option>
+
+                <option value="food">
+                    Food and Lifestyle
+                </option>
+
+                <option value="tourism">
+                    Tourism Attractions
+                </option>
+
+                <option value="other">
+                    Other
+                </option>
+
+            </select>
+
+            <label for="message">Your Message:</label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="6"
+                      placeholder="Write your message here"
+                      required></textarea>
+
+            <button type="submit">Submit</button>
+
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+    </main>
+
+  <footer>
+    <p class="image">Background Image is AI-generated.</p>
+    <p>&copy; 2026, Daniel Baivatu</p>
+    <a href="#header">Back to the top</a>
+
+  </footer>
+
 </body>
 </html>
